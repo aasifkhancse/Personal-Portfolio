@@ -1,0 +1,34 @@
+.achievement-section {
+  background: #0b0f14;
+  color: white;
+  padding: 50px 20px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.achievement-title {
+  text-align: center;
+  color: #2dd4bf;
+  font-size: 36px;
+  margin-bottom: 35px;
+}
+
+.achievement-grid {
+  max-width: 920px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .achievement-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+}
