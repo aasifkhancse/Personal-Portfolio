@@ -4,31 +4,49 @@ import "./Project.css";
 
 const projects = [
   {
-    title: "AI Chatbot",
+    title: "AI-Powered Code Editor – Agentic IDE",
     description:
-      "An intelligent chatbot built using LLMs and LangChain.",
-    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=AI+Chatbot",
-    tech: ["Python", "LangChain", "LLM"],
-    live: "https://your-live-project.com",
-    github: "https://github.com/your-username/ai-chatbot",
+      "An AI-powered agentic IDE featuring intelligent code editing, automated debugging, and AI-assisted developer workflows.",
+    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=Agentic+IDE",
+    tech: ["JavaScript", "AI Agents", "Generative AI"],
+    live: "",
+    github: "https://github.com/aasifkhancse/AI-Powered-Code-Editor-Agentic-IDE",
   },
   {
-    title: "Portfolio Website",
+    title: "AI Automation Platform",
     description:
-      "A responsive personal portfolio built using React and CSS.",
-    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=Portfolio",
-    tech: ["React", "CSS", "JavaScript"],
-    live: "https://your-portfolio.com",
-    github: "https://github.com/your-username/portfolio",
+      "A full-stack AI automation platform featuring custom AI agents, intelligent workflow orchestration, LangGraph, and MCP integration.",
+    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=AI+Automation",
+    tech: ["MERN Stack", "LangGraph", "MCP", "AI Agents"],
+    live: "",
+    github: "https://github.com/aasifkhancse/Al-Automation-Platform",
   },
   {
-    title: "AI Agent",
+    title: "Customer Churn Prediction",
     description:
-      "An autonomous AI agent for task automation.",
-    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=AI+Agent",
-    tech: ["Python", "LangGraph", "AI"],
-    live: "https://your-ai-agent.com",
-    github: "https://github.com/your-username/ai-agent",
+      "A machine learning application that predicts customer churn using data preprocessing, exploratory data analysis, and LightGBM with a Streamlit interface.",
+    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=Customer+Churn",
+    tech: ["Python", "Machine Learning", "LightGBM", "Streamlit"],
+    live: "https://customer-churn-prediction-3bqc.onrender.com",
+    github: "https://github.com/aasifkhancse/Customer-Churn-Prediction",
+  },
+  {
+    title: "Loan Approval Prediction",
+    description:
+      "A machine learning system that predicts loan approval using applicant financial information, feature engineering, and classification models.",
+    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=Loan+Approval",
+    tech: ["Python", "Pandas", "Machine Learning", "EDA"],
+    live: "https://loan-approval-fgoe.onrender.com",
+    github: "https://github.com/aasifkhancse/Loan-Approval.git",
+  },
+  {
+    title: "SMS Spam Detection",
+    description:
+      "An NLP-based machine learning model that classifies SMS messages as spam or legitimate using TF-IDF and Multinomial Naive Bayes.",
+    image: "https://placehold.co/600x400/0d141d/2dd4bf?text=SMS+Spam+Detection",
+    tech: ["Python", "NLP", "TF-IDF", "Naive Bayes"],
+    live: "https://sms-spam-detection-hlno.onrender.com",
+    github: "https://github.com/aasifkhancse/Sms-Spam-Detection",
   },
 ];
 
