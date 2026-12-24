@@ -66,7 +66,7 @@ function Home() {
               </a>
 
               <a
-                href="https://docs.google.com/document/d/1Ru98gPVLmaFieqUhIveMiiUuWRSn-EOv/edit?usp=drive_link&ouid=105345373387805901983&rtpof=true&sd=true"
+                href="https://docs.google.com/document/d/1y0AtFbjS0rSv-ju13VFNXZsqdWt3Os3j/edit?usp=drivesdk&ouid=105345373387805901983&rtpof=true&sd=true"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-btn"
