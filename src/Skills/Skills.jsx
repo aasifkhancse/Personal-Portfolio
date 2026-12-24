@@ -38,13 +38,13 @@ const skills = [
     ],
   },
   {
-    title: "Data Science",
+    title: "Data Analytics",
     icon: "📊",
     items: [
-      { name: "Pandas", percent: 90 },
       { name: "NumPy", percent: 88 },
+      { name: "Pandas", percent: 90 },
       { name: "Matplotlib", percent: 85 },
-      { name: "Data Analysis", percent: 90 },
+      { name: "Seaborn", percent: 90 },
     ],
   },
   {
@@ -52,7 +52,7 @@ const skills = [
     icon: "🗄️",
     items: [
       { name: "SQL", percent: 90 },
-      { name: "PostgreSQL", percent: 82 },
+      { name: "MongoDB", percent: 95 },
     ],
   },
   {
@@ -63,6 +63,7 @@ const skills = [
       { name: "LangGraph", percent: 85 },
       { name: "AI Agents", percent: 92 },
       { name: "RAG", percent: 88 },
+      { name: "MCP", percent: 88 },
     ],
   },
   {
@@ -71,8 +72,9 @@ const skills = [
     items: [
       { name: "Git & GitHub", percent: 92 },
       { name: "VS Code", percent: 95 },
-      { name: "AWS", percent: 80 },
+      { name: "Google Colab", percent: 95 },
       { name: "Docker", percent: 78 },
+      { name: "AWS", percent: 80 },
     ],
   },
 ];
